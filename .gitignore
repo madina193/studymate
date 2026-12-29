@@ -1,0 +1,25 @@
+# Зависимости и сборка
+node_modules/
+frontend/dist/
+backend/build/
+cmake-build-*/
+build/
+*.obj
+*.o
+*.exe
+
+# Данные приложения (создаются автоматически, содержат настройки API)
+data/
+report_part.docx
+
+# Секреты — никогда не коммитить!
+.env
+.env.local
+backend/data/settings.json
+*.key
+
+# Служебные файлы
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
