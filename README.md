@@ -26,12 +26,12 @@ studymate/
 │       ├── config.hpp/.cpp      # настройки: .env, переменные окружения, data/settings.json
 │       ├── store.hpp/.cpp       # JSON-хранилище: предметы, задачи, экзамены (CRUD)
 │       ├── stats.hpp/.cpp       # статистика: проценты, просрочки, дедлайны
-│       ├── http_client.hpp/.cpp # исходящие HTTPS-запросы (WinHTTP / curl)
-│       ├── ai.hpp/.cpp          # клиент rout.my + промпты + сессии квиза
+│       ├── http_client.hpp/.cpp # исходящие HTTPS-запросы
+│       ├── ai.hpp/.cpp          # клиент провайдера + промпты
 │       └── api.hpp/.cpp         # REST-маршруты /api/*
 ├── frontend/                    # React + TypeScript (Vite)
 │   ├── package.json
-│   ├── vite.config.ts           # прокси /api -> http://127.0.0.1:8080
+│   ├── vite.config.ts           # прокси /api 
 │   ├── tsconfig.json
 │   ├── index.html
 │   └── src/
@@ -41,7 +41,7 @@ studymate/
 │       ├── types.ts             # модели данных (Task, Exam, Subject, Stats…)
 │       ├── utils.ts             # работа с датами и ошибками
 │       ├── components.tsx       # карточки, графики (bar, donut, progress)
-│       ├── styles.css           # оформление (тёмная тема)
+│       ├── styles.css           # оформление
 │       └── pages/
 │           ├── DashboardPage.tsx   # обзор: KPI, графики, дедлайны
 │           ├── TasksPage.tsx       # задачи: CRUD, фильтры, отметка выполнения
@@ -49,7 +49,7 @@ studymate/
 │           ├── SubjectsPage.tsx    # предметы
 │           ├── AssistantPage.tsx   # 3 AI-инструмента
 │           └── SettingsPage.tsx    # ключ/модель + проверка соединения
-├── .env.example                 # шаблон конфигурации (без реального ключа)
+├── .env.example                 # шаблон конфигурации
 ├── .gitignore
 └── README.md
 ```
